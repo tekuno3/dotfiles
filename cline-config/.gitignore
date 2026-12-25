@@ -1,0 +1,8 @@
+/data/*
+
+!data/settings/
+data/settings/*
+!data/settings/global-settings.json
+!data/settings/*.example.json
+
+!data/rules/
