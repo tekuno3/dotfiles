@@ -6,6 +6,8 @@
 
 これを`~/.cline`からリンクにする
 
+`ln -f ~/dotfiles/cline/config ~/.cline`
+
 ### cline-config-container
 
 Dev Containers向け
