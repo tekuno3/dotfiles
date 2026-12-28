@@ -16,5 +16,4 @@ Dev Containers向け
 
 ### TODO
 
-- Dev ContainersなどでClineの設定を流用する方法
-  1. Dev Containersを使うならLLMやMCPのアクセス先を変えないといけない(localhost -> host.docker.internal ?)
+- Dev Containers内でClineが動かない問題の対処
