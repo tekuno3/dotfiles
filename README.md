@@ -2,8 +2,17 @@
 
 ## Cline
 
+### cline-config
+
+これを`~/.cline`からリンクにする
+
+### cline-config-container
+
+Dev Containers向け
+
+ローカルLLM使用時の`localhost`を`host.docker.internal`にするなど
+
 ### TODO
 
 - Dev ContainersなどでClineの設定を流用する方法
-  1. 拡張機能のホスト？ -> WSL(Windows) vs Dev Containers
-  2. Dev Containersを使うならLLMやMCPのアクセス先を変えないといけない(localhost -> host.docker.internal ?)
+  1. Dev Containersを使うならLLMやMCPのアクセス先を変えないといけない(localhost -> host.docker.internal ?)
