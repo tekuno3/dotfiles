@@ -16,7 +16,6 @@ Dev Containers向け
 
 ### TODO
 
-- Dev Containers内でClineが動かない問題の対処
 - `.bashrc`の追加
 - インストールスクリプトの作成
   - Dev Containersでの使用も視野に入れる

@@ -1,3 +1,6 @@
+.aws
+.cache
+.ssh
 .env
 .env.*
 !.env.example
@@ -5,3 +8,11 @@
 Thumbs.db
 *.swp
 *.swo
+.gvfs/
+.local/share/
+.local/state/
+.pm2/
+*.log
+*.tmp
+.Trash-*
+
