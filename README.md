@@ -18,4 +18,4 @@ Dev Containers向け
 
 - `.bashrc`の追加
 - インストールスクリプトの作成
-  - Dev Containersでの使用も視野に入れる
+  - stowに合わせてディレクトリ構造再検討
