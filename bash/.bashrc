@@ -119,9 +119,3 @@ fi
 # set default editor to vim
 export VISUAL=/usr/bin/vim
 export EDITOR=/usr/bin/vim
-
-# ssh settings
-if [ -z "$SSH_AUTH_SOCK" ]; then
-  eval "$(ssh-agent -s)"
-  ssh-add ~/.ssh/id_ed25519
-fi
