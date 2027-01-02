@@ -2,20 +2,8 @@
 
 ## Cline
 
-### cline-config
+`cline/.cline/data/settings`の`*.example.json`を手動でリネームする必要がある
 
-これを`~/.cline`からリンクにする
+## TODO
 
-`ln -f ~/dotfiles/cline/config ~/.cline`
-
-### cline-config-container
-
-Dev Containers向け
-
-ローカルLLM使用時の`localhost`を`host.docker.internal`にするなど
-
-### TODO
-
-- `.bashrc`の追加
-- インストールスクリプトの作成
-  - `.cline`ディレクトリ構造再検討
+- Dev Container向けのCline設定の検討
